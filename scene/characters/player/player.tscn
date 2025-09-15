@@ -1,0 +1,168 @@
+[gd_scene load_steps=20 format=3 uid="uid://cln0oswoxuqen"]
+
+[ext_resource type="Texture2D" uid="uid://cjvuv2ri3jqgj" path="res://assets/game/characters/basic_charakter_spritesheet.png" id="1_kjygs"]
+[ext_resource type="Texture2D" uid="uid://chwpn85gp8xq2" path="res://assets/game/characters/basic_charakter_actions.png" id="2_viwsh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjygs"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glldc"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_viwsh"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekqmh"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vj7nq"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(0, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7krq"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(48, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8nhx4"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wf2u3"]
+atlas = ExtResource("1_kjygs")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tg3vd"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6bj1"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_efkcd"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uy7wp"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8gxq7"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(0, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mhdd"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(48, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmjh5"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tg7s0"]
+atlas = ExtResource("2_viwsh")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_glldc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjygs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_glldc")
+}],
+"loop": true,
+"name": &"idle_back",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_viwsh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ekqmh")
+}],
+"loop": true,
+"name": &"idle_front",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vj7nq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v7krq")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8nhx4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wf2u3")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tg3vd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6bj1")
+}],
+"loop": true,
+"name": &"tilling_back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_efkcd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uy7wp")
+}],
+"loop": true,
+"name": &"tilling_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8gxq7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mhdd")
+}],
+"loop": true,
+"name": &"tilling_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmjh5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tg7s0")
+}],
+"loop": true,
+"name": &"tilling_right",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_glldc")
+animation = &"tilling_right"
+autoplay = "idle_front"
+frame = 1
+frame_progress = 0.270888
